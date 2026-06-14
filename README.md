@@ -1,1 +1,1 @@
-# Swiggy-data-analysis-2025
+# SQL COLLECTIONS
